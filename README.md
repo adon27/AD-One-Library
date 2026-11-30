@@ -2,7 +2,7 @@
 
 Book idea packs for the Reading Corner of [AD ONE](https://github.com/adon27/AD-One), an offline-first life manager for Android.
 
-![Packs](https://img.shields.io/badge/packs-6-1f6feb) ![Books](https://img.shields.io/badge/books-230-1f6feb) ![Idea cards](https://img.shields.io/badge/idea%20cards-1%2C328-1f6feb) ![Format](https://img.shields.io/badge/format-JSON-555)
+![Packs](https://img.shields.io/badge/packs-6-1f6feb) ![Books](https://img.shields.io/badge/books-230-1f6feb) ![Idea cards](https://img.shields.io/badge/idea%20cards-1%2C328-1f6feb) ![Format](https://img.shields.io/badge/format-JSON-555) ![License](https://img.shields.io/badge/license-CC%20BY%204.0-lightgrey)
 
 ## Overview
 
@@ -89,4 +89,4 @@ The cards are short original introductions to each book's ideas, written to enco
 
 ## License
 
-Released under the [MIT License](LICENSE). The cards are original summaries; the books they describe belong to their authors and publishers.
+The idea cards are licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](LICENSE): you may share and adapt them, including commercially, as long as you credit "AD ONE Library by Adon Dominic" and link to this repository. The cards are original summaries; the books they describe belong to their authors and publishers.
