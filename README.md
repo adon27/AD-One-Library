@@ -86,3 +86,7 @@ Files are served byte for byte (`.gitattributes` turns off line-ending conversio
 ## Note on content
 
 The cards are short original introductions to each book's ideas, written to encourage reading the books themselves. They are not a substitute for the books, nor professional, medical, financial or spiritual advice.
+
+## License
+
+Released under the [MIT License](LICENSE). The cards are original summaries; the books they describe belong to their authors and publishers.
